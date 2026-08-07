@@ -4,8 +4,45 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Pastelaria do Luisinho</title>
-
         <style>
+
+
+            /*
+                display: block
+
+                Características principais:
+
+                O elemento ocupa toda a largura disponível do container pai (mesmo que o conteúdo seja pequeno).
+                O elemento sempre começa numa nova linha e empurra o que vem depois para a linha seguinte.
+                Você pode definir width, height, margin e padding livremente em todas as direções.
+
+                display: flex
+
+                Transforma o elemento num container flexível (flex container), e todos os seus filhos diretos viram itens flexíveis (flex items), organizados ao longo de um eixo — por padrão, o eixo horizontal (row).
+
+                Características principais:
+
+                Os itens filhos ficam um do lado do outro por padrão (em linha).
+                Controla o alinhamento com propriedades como:
+                justify-content: alinha os itens no eixo principal (horizontal, por padrão) — ex: center, space-between, flex-start.
+                align-items: alinha os itens no eixo cruzado (vertical, por padrão) — ex: center, stretch.
+                flex-direction: muda o eixo principal — row (padrão) ou column (empilha verticalmente).
+                É ótimo para alinhar e distribuir espaço entre elementos, principalmente em uma dimensão (linha ou coluna).
+
+                display: grid
+
+                Transforma o elemento num container de grade (grid container), permitindo organizar os filhos em linhas e colunas ao mesmo tempo — ou seja, controla duas dimensões (diferente do flex, que é focado em uma).
+
+                Características principais:
+
+                Define a estrutura da grade com propriedades como:
+                grid-template-columns: define quantas colunas existem e sua largura (ex: grid-template-columns: 1fr 1fr; cria duas colunas iguais).
+                grid-template-rows: define as linhas.
+                gap: espaço entre as células da grade.
+                Se não definir grid-template-columns, o grid cria automaticamente uma única coluna, e cada filho direto ocupa uma linha nessa coluna — por isso, no seu form, cada label, input e div aparece empilhado verticalmente, como se fosse block.
+            */
+
+
             h1, p, label {
                 font-family: Arial, Helvetica, sans-serif;
             }
@@ -61,7 +98,7 @@
             img {
                 width: 20%;
                 display: block;
-                margin: auto;
+                margin: auto; /*O margin: auto faz com que o navegador distribua o espaço sobrando igualmente dos dois lados de um elemento, centralizando-o horizontalmente.*/
             }
         </style>
     </head>
